@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Extracurricular Activities</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #fbc3bc, #fdf6f0);
+      color: #3e2f2f;
+      overflow-x: hidden;
+    }
+    .top-nav {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    gap: 1rem;
+    z-index: 1000;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .nav-btn {
+    text-decoration: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 30px;
+    border: 3px solid #fd9bcf; /* purple */
+    color: #faa3de;
+    font-weight: 600;
+    font-size: 1rem;
+    background: white;
+    box-shadow: 0 4px 10px rgba(233, 98, 159, 0.567);
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .nav-btn:hover {
+    background-color:#fbc3bc;
+    color: white;
+    box-shadow: 0 6px 20px rgba(249, 153, 207, 0.5);
+  }
+
+    .back-button {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #fff;
+      color: #b25091;
+      padding: 10px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 3px 8px rgba(178, 80, 145, 0.25);
+      transition: background-color 0.3s ease;
+      z-index: 100;
+    }
+
+    .back-button:hover {
+      background-color: #f2a6ea;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px 40px;
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #7c2d12;
+    }
+
+    .activities-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+      gap: 30px;
+    }
+
+    .activity-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 25px 30px;
+      width: 300px;
+      box-shadow: 0 6px 15px rgba(100, 50, 100, 0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .activity-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(100, 50, 100, 0.25);
+    }
+
+    .activity-title {
+      font-weight: 700;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #8a245e;
+    }
+
+    .activity-desc {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #4a2c33;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 10px;
+      background-color: #fff0f5;
+      color: #7c2d12;
+      font-size: 0.9rem;
+      border-top: 1px solid #e6b8d9;
+    }
+
+    @media screen and (max-width: 768px) {
+      .activity-card {
+        width: 90%;
+      }
+      header {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="about.html" class="back-button">Back</a>
+     <nav class="top-nav">
+    <a href="index.html" class="nav-btn">Home</a>
+    <a href="about.html" class="nav-btn">About</a>
+    
+  </nav>
+  <header>Extracurricular Activities</header>
+
+  <div class="activities-container">
+
+    <div class="activity-card">
+      <div class="activity-title">NSS Volunteer</div>
+      <div class="activity-desc">
+        Participated in the National Service Scheme camp, contributing to team-building activities and leadership development.
+      </div>
+    </div>
+
+    <div class="activity-card">
+      <div class="activity-title">Toastmasters Club</div>
+      <div class="activity-desc">
+        Took part in Toastmasters sessions focused on enhancing public speaking, leadership, and communication skills.
+      </div>
+    </div>
+
+    <div class="activity-card">
+      <div class="activity-title">IEEE Member</div>
+      <div class="activity-desc">
+        Actively involved in IEEE Cell initiatives and events. Gained exposure to industry-led learning and tech community building.
+      </div>
+    </div>
+
+    <div class="activity-card">
+      <div class="activity-title">Hackathon Participant</div>
+      <div class="activity-desc">
+        Participated in a hackathon organized by Aavishkar at Ashoka Women’s Engineering College, working on real-world problem-solving.
+      </div>
+    </div>
+
+    <div class="activity-card">
+      <div class="activity-title">Technical Presentation</div>
+      <div class="activity-desc">
+        Gave a technical presentation during Aavishkar symposium, showcasing communication skills and subject expertise.
+      </div>
+    </div>
+
+  </div>
+
+  <footer>© 2025 Saniya Kowsar. All rights reserved.</footer>
+
+</body>
+</html>

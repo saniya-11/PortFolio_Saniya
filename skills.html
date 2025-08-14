@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skills - Saniya Kowsar</title>
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #fbc3bc, #fdf6f0);
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .top-nav {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    gap: 1rem;
+    z-index: 1000;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .nav-btn {
+    text-decoration: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 30px;
+    border: 3px solid #fd9bcf; /* purple */
+    color: #faa3de;
+    font-weight: 600;
+    font-size: 1rem;
+    background: white;
+    box-shadow: 0 4px 10px rgba(233, 98, 159, 0.567);
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .nav-btn:hover {
+    background-color:#fbc3bc;
+    color: white;
+    box-shadow: 0 6px 20px rgba(249, 153, 207, 0.5);
+  }
+  
+
+    .back-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: #f2a6ea;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(124, 33, 147, 0.3);
+      transition: 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: #d47ec6;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      color: #7c2d12;
+      margin-bottom: 1rem;
+    }
+
+    .lottie-box {
+      width: 200px;
+      margin-bottom: 20px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      max-width: 1000px;
+      width: 100%;
+    }
+
+    .skill-card {
+      background: #fff9f0;
+      border-radius: 20px;
+      padding: 1.5rem;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .skill-title {
+      display: flex;
+      align-items: center;
+      font-weight: 600;
+      font-size: 1.2rem;
+      margin-bottom: 0.8rem;
+      color: #7c2d12;
+    }
+
+    .skill-title span {
+      font-size: 1.5rem;
+      margin-right: 10px;
+    }
+
+    .skill-items {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e4b4d3;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #7c2d12;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="index.html" class="back-button">Back</a>
+  <nav class="top-nav">
+    <a href="index.html" class="nav-btn">Home</a>
+    <a href="about.html" class="nav-btn">About</a>
+    <a href="skills.html" class="nav-btn">Skills</a>
+    <a href="contact.html" class="nav-btn">Contact</a>
+  </nav>
+
+  <div class="lottie-box">
+    <lottie-player src="https://assets6.lottiefiles.com/packages/lf20_qp1q7mct.json"  background="transparent" speed="1" loop autoplay></lottie-player>
+  </div>
+
+  <h1>My Skills</h1>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-title"><span>💻</span>Languages</div>
+      <div class="skill-items">Python, Java (Core), JavaScript</div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-title"><span>🌐</span>Web Technologies</div>
+      <div class="skill-items">HTML, CSS, JavaScript</div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-title"><span>🗃️</span>Databases</div>
+      <div class="skill-items">MongoDB, SQL, MySQL, SQLite</div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-title"><span>🛠️</span>Dev Tools</div>
+      <div class="skill-items">Git, GitHub, VS Code, PyCharm, Eclipse, Canva, Figma</div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-title"><span>📦</span>Frameworks</div>
+      <div class="skill-items">Django, REST APIs</div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-title"><span>🎯</span>Soft Skills</div>
+      <div class="skill-items">Time Management, Communication, Adaptability, Team Collaboration, Multitasking</div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-title"><span>🎨</span>Other Skills</div>
+      <div class="skill-items">Object-Oriented Programming, Data Structures, UI/UX Design</div>
+    </div>
+  </div>
+
+  <footer>© 2025 Saniya Kowsar. All rights reserved.</footer>
+
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #fbc3bc, #fdf6f0);
+      margin: 0;
+      padding: 0;
+    }
+    .top-nav {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    gap: 1rem;
+    z-index: 1000;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .nav-btn {
+    text-decoration: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 30px;
+    border: 3px solid #fd9bcf; /* purple */
+    color: #faa3de;
+    font-weight: 600;
+    font-size: 1rem;
+    background: white;
+    box-shadow: 0 4px 10px rgba(233, 98, 159, 0.567);
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .nav-btn:hover {
+    background-color:#fbc3bc;
+    color: white;
+    box-shadow: 0 6px 20px rgba(249, 153, 207, 0.5);
+  }
+  
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #ea6b9c;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #db5eb7;
+    }
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border: 1px solid #ce9aba;
+      border-radius: 5px;
+      box-sizing: border-box;
+      font-size: 16px;
+      font-family: inherit;
+      resize: vertical;
+    }
+    textarea {
+      height: 120px;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      background-color: #c75e87;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #a04d75;
+    }
+    .footer {
+      text-align: center;
+      padding: 25px 10px;
+      background: #f99dd4;
+      color: white;
+      margin-top: 40px;
+      border-radius: 0 0 10px 10px;
+    }
+    .social-icons {
+      margin: 15px 0;
+    }
+    .social-icons a {
+      display: inline-block;
+      margin: 0 10px;
+      color: white;
+      font-size: 24px;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    .social-icons a:hover {
+      color: #d2a9f7;
+    }
+     footer {
+      margin-top: 60px;
+      padding: 40px 20px;
+      background-color: #fce6f4;
+      text-align: center;
+      border-top: 2px solid #f3d1d1;
+    }
+
+    .footer-text {
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #80002b;
+      font-weight: bold;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-button {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 10px 25px;
+      border: 2px solid #800046;
+      color: #800026;
+      font-weight: bold;
+      border-radius: 25px;
+      text-decoration: none;
+      background-color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    .contact-button:hover {
+      background-color: #80002f;
+      color: #fff;
+    }
+
+    @media screen and (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    .back-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: #f2a6ea;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(176, 43, 120, 0.3);
+      transition: 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: #d47ec6;
+    }
+  </style>
+ 
+</head>
+<body>
+    <a href="index.html" class="back-button">Home</a>
+    <nav class="top-nav">
+        
+    <a href="about.html" class="nav-btn">About</a>
+    <a href="skills.html" class="nav-btn">Skills</a>
+    <a href="contact.html" class="nav-btn">Contact</a>
+  </nav>
+
+  <div class="container">
+    <h1>Contact Us</h1>
+    <form action="https://formspree.io/f/xzzvorel" method="POST">
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" placeholder="Your name" required />
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="_replyto" placeholder="Your email" required />
+
+      <label for="subject">Subject *</label>
+      <input type="text" id="subject" name="subject" placeholder="Subject" required />
+
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" placeholder="Your message" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+ <footer class="footer">
+  <div class="footer-links">
+     <a href="https://linkedin.com/in/saniya-kowsar-p-119b77259">LinkedIn</a>
+      <a href="https://github.com/saniya-11">GitHub</a>
+      <a href="mailto:saniyakowsar135@gmail.com">Email</a>
+    </div>
+    <a href="mailto:saniyakowsar135@gmail.com" class="contact-button">Contact Me</a><br>
+  &copy; 2025 Saniya Kowsar. All rights reserved.
+</footer>
+
+  
+</body>
+</html>

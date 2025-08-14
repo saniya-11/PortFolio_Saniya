@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Me</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: linear-gradient(to bottom, #fbc3bc, #fdf6f0);
+      color: #333;
+    }
+    .top-nav {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    gap: 1rem;
+    z-index: 1000;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .nav-btn {
+    text-decoration: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 30px;
+    border: 3px solid #fd9bcf; /* purple */
+    color: #faa3de;
+    font-weight: 600;
+    font-size: 1rem;
+    background: white;
+    box-shadow: 0 4px 10px rgba(233, 98, 159, 0.567);
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .nav-btn:hover {
+    background-color:#fbc3bc;
+    color: white;
+    box-shadow: 0 6px 20px rgba(249, 153, 207, 0.5);
+  }
+  
+
+    header {
+      text-align: center;
+      padding: 60px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #800080;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    .about-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 50px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 20px;
+      padding: 30px;
+      width: 300px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(128, 0, 128, 0.2);
+    }
+
+    .emoji {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .card-title {
+      font-size: 1.4rem;
+      font-weight: bold;
+      color: #800080;
+      margin-bottom: 10px;
+    }
+
+    .card-text {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 40px 20px;
+      background-color: #fce8e6;
+      text-align: center;
+      border-top: 2px solid #f3d1d1;
+    }
+
+    .footer-text {
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #800080;
+      font-weight: bold;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-button {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 10px 25px;
+      border: 2px solid #800080;
+      color: #800080;
+      font-weight: bold;
+      border-radius: 25px;
+      text-decoration: none;
+      background-color: #fff;
+      transition: all 0.3s ease;
+    }
+
+    .contact-button:hover {
+      background-color: #800080;
+      color: #fff;
+    }
+
+    @media screen and (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+    .back-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: #f2a6ea;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(124, 33, 147, 0.3);
+      transition: background 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: #d47ec6;
+    }
+  </style>
+</head>
+<body>
+<a href="index.html" class="back-button">← Back</a>
+<nav class="top-nav">
+    <a href="index.html" class="nav-btn">Home</a>
+    <a href="about.html" class="nav-btn">About</a>
+    <a href="skills.html" class="nav-btn">Skills</a>
+    <a href="contact.html" class="nav-btn">Contact</a>
+  </nav>
+  <header>
+    <h1>About Me</h1>
+    <p>A little more about my background, passions, and what I bring to the table.</p>
+  </header>
+
+  <section class="about-section">
+
+    <a href="education.html" style="text-decoration: none; color: inherit;">
+      <div class="card">
+        <div class="emoji">🎓</div>
+        <div class="card-title">Education</div>
+        <div class="card-text">
+          B.Tech in Computer Science Engineering.<br/>
+          Strong foundation in HTML, CSS, Python, Django, and more.
+        </div>
+      </div>
+    </a>
+
+    <a href="certifications.html" style="text-decoration: none; color: inherit;">
+      <div class="card">
+        <div class="emoji">📜</div>
+        <div class="card-title">Certifications</div>
+        <div class="card-text">
+          Certified in web development & backend tools. Courses in Python, Django, Git, and UI/UX design.
+        </div>
+      </div>
+    </a>
+
+    <a href="extracurricular.html" style="text-decoration: none; color: inherit;">
+      <div class="card">
+        <div class="emoji">🎯</div>
+        <div class="card-title">ExtraCurricular</div>
+        <div class="card-text">
+          Beyond The Code , Where Creativity Meets Passion.
+        </div>
+      </div>
+    </a>
+
+  </section>
+
+  <footer>
+    <div class="footer-text">© 2025 Saniya Kowsar. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="https://linkedin.com/in/yourprofile">LinkedIn</a>
+      <a href="https://github.com/yourusername">GitHub</a>
+      <a href="mailto:youremail@example.com">Email</a>
+    </div>
+    <a href="mailto:youremail@example.com" class="contact-button">Contact Me</a>
+  </footer>
+
+</body>
+
+</html>

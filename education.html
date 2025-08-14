@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Education</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #fbc3bc, #f0eae4);
+      color: #3e2f2f;
+      overflow-x: hidden;
+    }
+    .top-nav {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    gap: 1rem;
+    z-index: 1000;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .nav-btn {
+    text-decoration: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 30px;
+    border: 3px solid #fd9bcf; /* purple */
+    color: #faa3de;
+    font-weight: 600;
+    font-size: 1rem;
+    background: white;
+    box-shadow: 0 4px 10px rgba(233, 98, 159, 0.567);
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .nav-btn:hover {
+    background-color:#fbc3bc;
+    color: white;
+    box-shadow: 0 6px 20px rgba(249, 153, 207, 0.5);
+  }
+  
+
+
+    .container {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #5a057f;
+      font-size: 3rem;
+      margin-bottom: 40px;
+    }
+
+    .timeline {
+      position: relative;
+      margin-left: 20px;
+      border-left: 3px solid #9d30a7;
+    }
+
+    .timeline-entry {
+      position: relative;
+      margin-bottom: 40px;
+      padding-left: 30px;
+    }
+
+    .timeline-entry::before {
+      content: "🎓";
+      position: absolute;
+      left: -18px;
+      top: 0;
+      font-size: 20px;
+    }
+
+    .card {
+      background-color: #fff7ee;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .degree {
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: #333;
+    }
+
+    .school {
+      font-style: italic;
+      color: #555;
+    }
+
+    .info {
+      font-size: 0.95rem;
+      margin-top: 8px;
+      color: #555;
+    }
+
+   .back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #ffc2f0; /* Purple from your theme */
+  background: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  z-index: 1000;
+}
+
+.back-button:hover {
+  background: #f3f3f3;
+}
+
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+      .card {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+    <a href="about.html" class="back-button">← Back </a>
+    <nav class="top-nav">
+    <a href="index.html" class="nav-btn">Home</a>
+    <a href="about.html" class="nav-btn">About</a>
+    
+  </nav>
+
+
+  <div class="container">
+    <h1>My Education</h1>
+
+    <div class="timeline">
+      
+      <div class="timeline-entry">
+        <div class="card">
+          <div class="degree">Bachelor of Technology - Computer Science and Engineering</div>
+          <div class="school">Srinivasa Ramanujan Institute Of Technology</div>
+          <div class="info">2022 – 2026 | Anantapur, India</div>
+        </div>
+      </div>
+
+      <div class="timeline-entry">
+        <div class="card">
+          <div class="degree">Board of Intermediate Education - MPC</div>
+          <div class="school">Narayana Junior College</div>
+          <div class="info">2020 – 2022 | Percentage: 88.4% | Anantapur, India</div>
+        </div>
+      </div>
+
+      <div class="timeline-entry">
+        <div class="card">
+          <div class="degree">Board of Secondary Schooling</div>
+          <div class="school">Prasad Talent School</div>
+          <div class="info">2020 | Percentage: 95% | Anantapur, India</div>
+        </div>
+      </div>
+
+    </div>
+
+    
+  </div>
+
+</body>
+</html>

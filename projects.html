@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects - Saniya Kowsar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       background: linear-gradient(to bottom, #fbc3bc, #f0eae4);
+      color: #3e2f2f;
+      padding: 4rem 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+    .top-nav {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    gap: 1rem;
+    z-index: 1000;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .nav-btn {
+    text-decoration: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 30px;
+    border: 3px solid #fd9bcf; /* purple */
+    color: #faa3de;
+    font-weight: 600;
+    font-size: 1rem;
+    background: white;
+    box-shadow: 0 4px 10px rgba(233, 98, 159, 0.567);
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .nav-btn:hover {
+    background-color:#fbc3bc;
+    color: white;
+    box-shadow: 0 6px 20px rgba(249, 153, 207, 0.5);
+  }
+  
+
+    h1 {
+      font-size: 2.5rem;
+      color: #7c2d12;
+      margin-bottom: 3rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .section-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      width: 100%;
+      max-width: 1000px;
+    }
+
+    .section-card {
+      position: relative;
+      width: 220px;
+      height: 220px;
+      background-color: #fff9f0;
+      border-radius: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 1.5rem;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .section-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+    }
+
+    .section-card h3 {
+      margin: 1rem 0 0.5rem;
+      font-size: 1.3rem;
+      color: #7c2d12;
+      font-weight: 700;
+    }
+
+    .section-card p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .section-card span {
+      font-size: 2.5rem;
+    }
+
+    a.card-link {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Reduce glow intensity */
+    .section-card::before {
+      content: '';
+      position: absolute;
+      top: -8px;
+      left: -8px;
+      right: -8px;
+      bottom: -8px;
+      border-radius: 20px;
+      background: linear-gradient(270deg, #d7d2df, #c084fc, #d7d0e5);
+      filter: blur(10px); /* Reduced blur */
+      opacity: 0.25; /* Reduced opacity */
+      z-index: -1;
+      animation: glowPulse 4s ease-in-out infinite;
+    }
+
+    @keyframes glowPulse {
+      0%, 100% {
+        opacity: 0.25;
+        filter: blur(10px) brightness(1);
+      }
+      50% {
+        opacity: 0.4;
+        filter: blur(14px) brightness(1.1);
+      }
+    }
+
+    /* Back Button */
+    .back-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: #f2a6ea;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      font-weight: 600;
+      text-decoration: none;
+      box-shadow: 0 5px 15px rgba(124, 33, 147, 0.4);
+      transition: background 0.3s ease;
+    }
+
+    .back-button:hover {
+      background-color: #e99bff;
+    }
+
+    @media (max-width: 600px) {
+      .section-card {
+        width: 90%;
+        height: auto;
+        padding: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="index.html" class="back-button">← Home</a>
+  <nav class="top-nav">
+    <a href="about.html" class="nav-btn">About</a>
+    <a href="skills.html" class="nav-btn">Skills</a>
+    <a href="contact.html" class="nav-btn">Contact</a>
+  </nav>
+
+  <h1>Explore My Projects</h1>
+
+  <div class="section-container">
+    <a class="card-link" href="frontend.html">
+      <div class="section-card">
+        <span>🎨</span>
+        <h3>Frontend</h3>
+        <p>UI projects using HTML, CSS, JS</p>
+      </div>
+    </a>
+
+    <a class="card-link" href="backend.html">
+      <div class="section-card">
+        <span>🧠</span>
+        <h3>Backend</h3>
+        <p>Logic-based tools using Python, APIs</p>
+      </div>
+    </a>
+
+    <a class="card-link" href="fullstack.html">
+      <div class="section-card">
+        <span>🧩</span>
+        <h3>Full Stack</h3>
+        <p>End-to-end applications & platforms</p>
+      </div>
+    </a>
+
+    <a class="card-link" href="figma.html">
+      <div class="section-card">
+        <span>🖌️</span>
+        <h3>Figma</h3>
+        <p>UI/UX designs and wireframes</p>
+      </div>
+    </a>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,551 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Certifications - Saniya Kowsar</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff6f2;
+      color: #333;
+    }
+
+    .back-button {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #f2a6ea;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 5px 15px rgba(124, 33, 147, 0.3);
+      transition: background 0.3s ease;
+      z-index: 1000;
+    }
+
+    .back-button:hover {
+      background-color: #e99bff;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 100px 20px 20px;
+      font-size: 2.5rem;
+      color: #7c2d12;
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 1200px;
+      margin: auto;
+      padding: 2rem 0;
+    }
+
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 6px;
+      background-color: #f2a6ea;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -3px;
+    }
+
+    .timeline-item {
+      padding: 20px 40px;
+      position: relative;
+      background-color: inherit;
+      width: 50%;
+    }
+
+    .timeline-item::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      right: -10px;
+      background-color: white;
+      border: 4px solid #f2a6ea;
+      top: 30px;
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    .left {
+      left: 0;
+    }
+
+    .right {
+      left: 50%;
+    }
+
+    .right::after {
+      left: -10px;
+    }
+
+    .content {
+      background-color: #fff9f0;
+      padding: 20px 30px;
+      border-radius: 20px;
+      position: relative;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .content:hover {
+      transform: translateY(-5px);
+    }
+
+    .emoji {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .title {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #7c2d12;
+    }
+
+    .provider {
+      font-size: 0.95rem;
+      color: #555;
+      margin: 5px 0 15px;
+    }
+
+    .view-btn {
+      background-color: #f2a6ea;
+      color: white;
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .view-btn:hover {
+      background-color: #e99bff;
+    }
+
+    @media screen and (max-width: 768px) {
+      .timeline::after {
+        left: 31px;
+      }
+
+      .timeline-item {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+      }
+
+      .timeline-item::after {
+        left: 15px;
+      }
+
+      .right {
+        left: 0%;
+      }
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 4rem;
+      padding: 1rem;
+      font-size: 0.9rem;
+      background-color: #fff;
+      border-top: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="about.html" class="back-button">← Back</a>
+
+  <h1>My Certifications</h1>
+
+  <div class="timeline">
+
+   
+    <div class="timeline-item left">
+      <div class="content">
+        <div class="emoji">🧾</div>
+        <div class="title">Certified System Administrator</div>
+        <div class="provider">ServiceNow</div>
+        <a href="certificates/ServiceNowCSA.pdf" target="_blank" class="view-btn">View Certificate</a>
+      </div>
+    </div>
+
+  
+    <div class="timeline-item right">
+      <div class="content">
+        <div class="emoji">🧠</div>
+        <div class="title">Certified App Developer</div>
+        <div class="provider">ServiceNow</div>
+        <a href="certificates/ServiceNowCAD.pdf" target="_blank" class="view-btn">View Certificate</a>
+      </div>
+    </div>
+
+    
+    <div class="timeline-item left">
+      <div class="content">
+        <div class="emoji">📘</div>
+        <div class="title">Intro to Linux</div>
+        <div class="provider">edX</div>
+        <a href="certificates/LinuxEdx.pdf" target="_blank" class="view-btn">View Certificate</a>
+      </div>
+    </div>
+
+   
+    <div class="timeline-item right">
+      <div class="content">
+        <div class="emoji">💾</div>
+        <div class="title">Intro to MongoDB</div>
+        <div class="provider">MongoDB University</div>
+        <a href="certificates/MongoDBIntro.pdf" target="_blank" class="view-btn">View Certificate</a>
+      </div>
+    </div>
+
+    
+    <div class="timeline-item left">
+      <div class="content">
+        <div class="emoji">🎨</div>
+        <div class="title">Mastering Figma</div>
+        <div class="provider">GUVI</div>
+        <a href="certificates/FigmaGUVI.pdf" target="_blank" class="view-btn">View Certificate</a>
+      </div>
+    </div>
+
+    
+    <div class="timeline-item right">
+      <div class="content">
+        <div class="emoji">🧮</div>
+        <div class="title">DSA Certificate</div>
+        <div class="provider">Smart Interviews</div>
+        <a href="certificates/SmartInterviewsDSA.pdf" target="_blank" class="view-btn">View Certificate</a>
+      </div>
+    </div>
+
+    
+    <div class="timeline-item left">
+      <div class="content">
+        <div class="emoji">🎓</div>
+        <div class="title">Employability Skills</div>
+        <div class="provider">Wadhwani Foundation</div>
+        <a href="certificates/Wadhwani Foundation Certificate.pdf" target="_blank" class="view-btn">View Certificate</a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2025 Saniya Kowsar. All rights reserved.
+  </footer>
+
+</body>
+</html>
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unique Certifications - Horizontal Slider</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+       background: linear-gradient(to bottom, #fbc3bc, #f0eae4);
+      color: #3e2f2f;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }.top-nav {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    display: flex;
+    gap: 1rem;
+    z-index: 1000;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .nav-btn {
+    text-decoration: none;
+    padding: 0.5rem 1.25rem;
+    border-radius: 30px;
+    border: 3px solid #fd9bcf; /* purple */
+    color: #faa3de;
+    font-weight: 600;
+    font-size: 1rem;
+    background: white;
+    box-shadow: 0 4px 10px rgba(233, 98, 159, 0.567);
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .nav-btn:hover {
+    background-color:#fbc3bc;
+    color: white;
+    box-shadow: 0 6px 20px rgba(249, 153, 207, 0.5);
+  }
+  
+
+    a.back-button {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      background-color: #fff9f0dd;
+      color: #7c2d12;
+      padding: 10px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 3px 8px rgba(124, 45, 25, 0.25);
+      transition: background-color 0.3s ease;
+      z-index: 100;
+      user-select: none;
+    }
+
+    a.back-button:hover {
+      background-color: #f2a6ea;
+      color: white;
+    }
+
+    header {
+      padding: 100px 0 30px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 2.8rem;
+      letter-spacing: 2px;
+      user-select: none;
+    }
+
+    .slider-container {
+      flex: 1;
+      max-width: 90vw;
+      margin: 0 auto 80px;
+      overflow: hidden;
+      position: relative;
+      height: 280px;
+    }
+
+    .certificates-list {
+      display: flex;
+      flex-direction: row;
+      gap: 40px;
+      height: 100%;
+      overflow-x: scroll;
+      scroll-behavior: smooth;
+      padding-bottom: 10px;
+      padding-left: 20px;
+    }
+
+    /* Hide native scrollbar but still scrollable */
+    .certificates-list::-webkit-scrollbar {
+      height: 8px;
+    }
+    .certificates-list::-webkit-scrollbar-thumb {
+      background: #f2a6eaaa;
+      border-radius: 10px;
+    }
+    .certificates-list::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .certificate-card {
+      background: #fff9f0;
+      border-radius: 25px;
+      box-shadow: 0 8px 20px rgba(124, 33, 71, 0.12);
+      padding: 25px 30px;
+      cursor: pointer;
+      opacity: 0.5;
+      transform: scale(0.85);
+      transition: transform 0.3s ease, opacity 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 320px;
+      user-select: none;
+      position: relative;
+      height: 220px;
+    }
+
+    .certificate-card.active {
+      opacity: 1;
+      transform: scale(1);
+      box-shadow: 0 12px 35px rgba(124, 33, 71, 0.25);
+      z-index: 10;
+      user-select: text;
+    }
+
+    .emoji {
+      font-size: 2.6rem;
+      user-select: none;
+    }
+
+    .cert-title {
+      font-weight: 700;
+      font-size: 1.3rem;
+      color: #7c2d12;
+    }
+
+    .provider {
+      font-size: 1rem;
+      font-weight: 500;
+      color: #b36276;
+      font-style: italic;
+    }
+
+    .view-btn {
+      margin-top: auto;
+      align-self: flex-start;
+      background: #f2a6ea;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 18px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+      box-shadow: 0 4px 10px rgba(241, 0, 162, 0.3);
+      user-select: none;
+    }
+
+    .view-btn:hover {
+      background-color: #d47ec6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 0.9rem;
+      color: #7c2d12;
+      background: #fff9f0;
+      box-shadow: inset 0 1px 3px #f2a6eaaa;
+      user-select: none;
+    }
+
+    @media screen and (max-width: 400px) {
+      .certificate-card {
+        min-width: 260px;
+        height: 200px;
+        padding: 20px;
+      }
+      header {
+        font-size: 2rem;
+        padding-top: 70px;
+      }
+      .slider-container {
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="about.html" class="back-button" aria-label="Back to About page">Back</a>
+   <nav class="top-nav">
+    <a href="index.html" class="nav-btn">Home</a>
+    <a href="about.html" class="nav-btn">About</a>
+    
+  </nav>
+
+  <header>My Certifications</header>
+
+  <div class="slider-container" aria-label="Certification cards horizontal slider">
+    <div class="certificates-list" tabindex="0">
+      <div class="certificate-card active" tabindex="0">
+        <div class="emoji" aria-hidden="true">🧾</div>
+        <div class="cert-title">Certified System Administrator</div>
+        <div class="provider">ServiceNow</div>
+        <a href="certificates/ServiceNowCSA.pdf" target="_blank" rel="noopener" class="view-btn" aria-label="View Certified System Administrator Certificate">View Certificate</a>
+      </div>
+
+      <div class="certificate-card" tabindex="0">
+        <div class="emoji" aria-hidden="true">🧠</div>
+        <div class="cert-title">Certified Application Developer</div>
+        <div class="provider">ServiceNow</div>
+        <a href="certificates/ServiceNowCAD.pdf" target="_blank" rel="noopener" class="view-btn" aria-label="View Certified Application Developer Certificate">View Certificate</a>
+      </div>
+
+      <div class="certificate-card" tabindex="0">
+        <div class="emoji" aria-hidden="true">📘</div>
+        <div class="cert-title">Introduction to Linux</div>
+        <div class="provider">edX</div>
+        <a href="certificates/LinuxEdx.pdf" target="_blank" rel="noopener" class="view-btn" aria-label="View Introduction to Linux Certificate">View Certificate</a>
+      </div>
+
+      <div class="certificate-card" tabindex="0">
+        <div class="emoji" aria-hidden="true">💾</div>
+        <div class="cert-title">Introduction to MongoDB</div>
+        <div class="provider">MongoDB University</div>
+        <a href="certificates/MongoDBIntro.pdf" target="_blank" rel="noopener" class="view-btn" aria-label="View Introduction to MongoDB Certificate">View Certificate</a>
+      </div>
+
+      <div class="certificate-card" tabindex="0">
+        <div class="emoji" aria-hidden="true">🎨</div>
+        <div class="cert-title">Mastering Figma: Beginner to Expert UI/UX Design</div>
+        <div class="provider">GUVI</div>
+        <a href="certificates/FigmaGUVI.pdf" target="_blank" rel="noopener" class="view-btn" aria-label="View Mastering Figma Certificate">View Certificate</a>
+      </div>
+
+      <div class="certificate-card" tabindex="0">
+        <div class="emoji" aria-hidden="true">🧮</div>
+        <div class="cert-title">DSA Certificate</div>
+        <div class="provider">Smart Interviews</div>
+        <a href="certificates/SmartInterviewsDSA.pdf" target="_blank" rel="noopener" class="view-btn" aria-label="View DSA Certificate">View Certificate</a>
+      </div>
+
+      <div class="certificate-card" tabindex="0">
+        <div class="emoji" aria-hidden="true">🎓</div>
+        <div class="cert-title">Employability Skills</div>
+        <div class="provider">Wadhwani Foundation</div>
+        <a href="certificates/Wadhwani Foundation Certificate.pdf" target="_blank" rel="noopener" class="view-btn" aria-label="View Employability Skills Certificate">View Certificate</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2025 Saniya Kowsar. All rights reserved.</footer>
+
+  <script>
+    const cards = document.querySelectorAll('.certificate-card');
+    const container = document.querySelector('.certificates-list');
+
+    function setActiveCard(index) {
+      cards.forEach((card, i) => {
+        if(i === index) {
+          card.classList.add('active');
+          card.scrollIntoView({behavior: 'smooth', inline: 'center'});
+          card.focus();
+        } else {
+          card.classList.remove('active');
+        }
+      });
+    }
+
+    cards.forEach((card, idx) => {
+      card.addEventListener('mouseenter', () => {
+        setActiveCard(idx);
+      });
+      card.addEventListener('focus', () => {
+        setActiveCard(idx);
+      });
+    });
+
+    // Initialize first card as active and scroll to it
+    setActiveCard(0);
+  </script>
+</body>
+</html>
+
